@@ -9,7 +9,7 @@ const App: React.FC<AppProps> = ({ title }) => {
 
   const handleClick = (): void => {
     setCount(count + 1);
-    alert(`Button clicked ${count + 1} times!`);
+    alert(`Button has been clicked ${count + 1} times!`);
   };
 
   return (
