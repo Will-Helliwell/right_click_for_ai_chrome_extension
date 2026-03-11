@@ -1,6 +1,8 @@
-# TypeScript Chrome Extension
+# Right Click For AI Chrome Extension
 
-A Chrome extension built with React, TypeScript, and Tailwind CSS.
+A Chrome extension that provides AI-powered responses to user queries.
+
+Built with React, TypeScript, and Tailwind CSS.
 
 ## Prerequisites
 
